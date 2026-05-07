@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+ <trees>
+     <tree path="/src/assets" title="静态资源，图片"/>
+     <tree path="/src/components" title="通用组件"/>
+     <tree path="/src/composable" title="组合功能通用函数"/>
+     <tree path="/src/icons" title="svg图标"/>
+     <tree path="/src/router" title="路由"/>
+     <tree path="/src/services" title="接口服务API"/>
+     <tree path="/src/stores" title="状态仓库"/>
+     <tree path="/src/styles" title="样式"/>
+     <tree path="/src/types" title="TS类型"/>
+     <tree path="/src/utils" title="工具函数"/>
+     <tree path="/src/views" title="页面"/>
+    <tree path="/src/main.ts" title="入口文件" extension="ts"/>
+    <tree path="/src/App.vue" title="根组件" extension="vue"/>
+</trees>
